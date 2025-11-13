@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Alarm</string>
+    
+    <!-- Main Activity -->
+    <string name="enable_monitoring">Enable Battery Monitoring</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="status_ready">Ready to monitor battery</string>
+    <string name="status_active">Battery monitoring active</string>
+    <string name="status_permissions_required">Permissions required</string>
+    <string name="monitoring_started">Battery monitoring started</string>
+    <string name="monitoring_stopped">Battery monitoring stopped</string>
+    <string name="notification_permission_required">Notification permission is required</string>
+    <string name="overlay_permission_required">Overlay permission is required for lock screen alerts</string>
+    <string name="overlay_permission_granted">Overlay permission granted</string>
+    
+    <!-- Alarm Activity -->
+    <string name="battery_charged">BATTERY CHARGED</string>
+    <string name="stop_alarm">STOP ALARM</string>
+    <string name="tap_anywhere">Tap anywhere to stop</string>
+    <string name="battery_message">Battery charged to %1$d%%!\nUnplug charger to preserve battery health.</string>
+    
+    <!-- Service -->
+    <string name="service_title">Battery Monitor Active</string>
+    <string name="service_description">Monitoring battery level for 90%% charge alert</string>
+    <string name="service_channel_name">Battery Monitor Service</string>
+    <string name="service_channel_description">Monitors battery level for charging alerts</string>
+    
+    <!-- Features -->
+    <string name="feature_list">• Works even when phone is locked\n• Alarm repeats until manually stopped\n• Automatically stops when charger is unplugged</string>
+    <string name="app_description">Get notified when your phone reaches 90%% charge</string>
+</resources>
